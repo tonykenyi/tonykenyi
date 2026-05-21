@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-labelledby="title">
+  <title>Portrait Placeholder</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0c1f3b"/>
+      <stop offset="100%" stop-color="#122d54"/>
+    </linearGradient>
+    <linearGradient id="light" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3c9eff" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#0a1431" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="18" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect x="0" y="0" width="800" height="1000" rx="80" fill="url(#bg)"/>
+  <circle cx="400" cy="220" r="180" fill="#13365d"/>
+  <rect x="220" y="420" width="360" height="380" rx="160" fill="#142b52"/>
+  <path d="M260 420c0-72 58-130 130-130h20c72 0 130 58 130 130v210H260V420Z" fill="#0f2550"/>
+  <path d="M240 864c0-102 84-186 186-186h148c102 0 186 84 186 186v36H240v-36Z" fill="#0b1c3a"/>
+  <g opacity="0.25" filter="url(#glow)">
+    <circle cx="400" cy="220" r="220" fill="#4fc3ff"/>
+  </g>
+  <path d="M400 120c46 0 80 42 80 86s-34 86-80 86-80-42-80-86 34-86 80-86Z" fill="#1f4b79"/>
+  <path d="M346 160c0-24 18-44 40-44s40 20 40 44v42H346v-42Z" fill="#204f82"/>
+  <path d="M255 458s80-22 145-22 145 22 145 22v48H255v-48Z" fill="#1b3f6f"/>
+  <path d="M310 528h180v120H310V528Z" fill="#1c3d70"/>
+  <path d="M340 700c0-42 30-76 66-76s66 34 66 76" fill="none" stroke="#4dc1ff" stroke-width="14" stroke-linecap="round"/>
+  <path d="M160 160h140" stroke="#4dc1ff" stroke-width="7" stroke-linecap="round" opacity="0.5"/>
+  <path d="M500 80h120" stroke="#4dc1ff" stroke-width="7" stroke-linecap="round" opacity="0.5"/>
+  <path d="M120 720h120" stroke="#4dc1ff" stroke-width="5" stroke-linecap="round" opacity="0.4"/>
+  <path d="M580 760h120" stroke="#4dc1ff" stroke-width="5" stroke-linecap="round" opacity="0.4"/>
+  <path d="M120 460h120" stroke="#4dc1ff" stroke-width="2" stroke-linecap="round" opacity="0.35"/>
+</svg>
